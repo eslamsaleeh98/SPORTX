@@ -31,7 +31,12 @@
 ## 🎨 Design System
 The app features a modern, athletic aesthetic using a **Vibrant Blue** primary color palette, focused on high readability and a "Premium" user experience.
 
-### Portfolio Showcase
-Check out the interactive [Web Portfolio](index.html) (Run locally to view).
+### 🚀 Project Showcase
+<a href="https://eslamsaleeh98.github.io/SPORTX/" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Web%20Portfolio-0066FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Demo" />
+</a>
+
+> [!TIP]
+> To view this portfolio live on GitHub, ensure you have enabled **GitHub Pages** in your repository settings (Settings > Pages > Branch: main > Save).
 
 
